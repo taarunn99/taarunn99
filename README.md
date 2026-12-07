@@ -18,8 +18,11 @@ I lead IT and marketing for a 5-company building materials group in Dubai. I bui
 | [60newton.com](https://60newton.com) · [code](https://github.com/taarunn99/sixty-newton-website) | Contractor website, built in 4 days | Lighthouse 100/92/100/100. Homepage at position 3.2 in 10 weeks |
 | [gcbuae.com](https://gcbuae.com) · [code](https://github.com/taarunn99/gcbuae) | 250+ page surfaces catalogue built from PDF catalogues | #1 in ChatGPT and Google AI Overviews for every brand it sells |
 | [sahihicc.com](https://sahihicc.com) | Client website for a construction chemicals company in Tanzania | English and Swahili, 3D visuals modelled in Blender, domain and mail moved without downtime |
-| [Scroll World](https://github.com/taarunn99/scroll-world) | A skill that turns any brand into a scrollable 3D web experience | Open source |
+| [Staff catalogue app](https://github.com/taarunn99/lapizblue-catalogue) | Offline cross-brand catalogue for the sales team, installable as an app | 198 products, cross-brand alternatives engine, works offline |
+| [Estimating app](https://github.com/taarunn99/sixtynewton-estimating) | Quotes for a contracting company, with a built-in AI assistant | All 14 work types |
+| [Lead revenue tracker](https://github.com/taarunn99/lapizleadestimation) | Weekly lead snapshots turned into a pipeline view | 316 verified leads, Nov 2025 to Jul 2026 |
 | [Staff quiz platform](https://github.com/taarunn99/Mapei-quiz) | Product training with logins, leaderboards and score alerts | 12 staff in round one |
+| [SmaranAI](https://github.com/taarunn99/nus-alzheimers) | Alzheimer's stage detection from brain MRI, NUS School of Computing | Up to 95% accuracy on 85,000+ scans. Project of the batch |
 
 ## Automation and AI
 
